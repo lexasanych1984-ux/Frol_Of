@@ -1,0 +1,1 @@
+- [Следующий шаг: разбор несовпавших сделок](next-step-trade-mismatch.md) — ждём скрины TV от пользователя, сверяем с reports/mismatch_days.md
